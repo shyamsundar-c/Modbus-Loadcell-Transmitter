@@ -1,0 +1,36 @@
+Automated Test System for Load Cell Transmitter Modules:
+Overview:
+Industrial automation project developed for performing Automated Functional Circuit Testing (FCT) on Load Cell Transmitter Modules using Qt Framework and serial communication.
+
+Key Features:
+Automated sequential functional testing
+Real-time serial communication (RS232/RS485)
+Interactive Qt-based GUI application
+Automated PASS/FAIL validation
+Timeout and error handling
+Real-time monitoring and debugging
+
+Technologies Used:
+C++
+Qt Framework
+Qt SerialPort
+Arduino
+CMake
+
+Functional Tests:
+RS232 Communication Test
+RS485 Communication Test
+Calibration Verification
+EEPROM Validation
+Digital Input Testing
+3mV Signal Testing
+Bit Resolution Analysis
+
+Highlights:
+Reduced manual testing effort
+Improved testing accuracy and reliability
+Implemented real-time hardware-software interfacing
+Enhanced industrial testing efficiency
+
+Author:
+SHYAM SUNDAR C
